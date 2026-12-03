@@ -20,3 +20,12 @@ A responsive React + Vite task manager with create, read, update, and delete (CR
 
 ## Build for production
 Run `npm run build`; the production files will be created in `dist/`.
+
+## Technologies Used
+
+- React.js
+- JavaScript
+- Vite
+- HTML5
+- CSS3
+- Browser LocalStorage
