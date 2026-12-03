@@ -1,3 +1,4 @@
+
 import React, { useState, useEffect, useMemo } from 'react';
 import Sidebar from './components/Sidebar';
 import StatsGrid from './components/StatsGrid';
@@ -205,6 +206,8 @@ export default function App() {
             <span>
               Showing <strong>{filteredTasks.length}</strong>{' '}
               {filteredTasks.length === 1 ? 'task' : 'tasks'}
+              {' · '}
+              <strong>{counts.pending}</strong> pending overall
             </span>
           </div>
 
